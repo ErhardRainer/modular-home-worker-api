@@ -1,0 +1,19 @@
+site_name: Modular Home Worker API Docs
+site_description: "API-Dokumentation — modular-home-worker-api"
+nav:
+  - Home: README.md
+  - OpenAPI: openapi.md
+  - Endpoints:
+      - System Time: endpoints/system/time.md
+
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings
+
+extra:
+  social:
+    - type: github
+      link: https://github.com/your-org/modular-home-worker-api
